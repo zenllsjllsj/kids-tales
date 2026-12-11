@@ -1,0 +1,6 @@
+p03: cupboard swings to the camera like a floating box and hides Mum -> cupboard against back wall, doors open from frame 1, seed 4003
+p18: too dark, Jack barely visible, door opens and he is gone at the end -> firelight beam on his face, stays inside, seed 4018
+p32: Jack's face turns worried while saying 'I promise!' -> big confident grin, brave face kept, seed 4032
+p42: Jack already holds an axe (Mum brings it in p43) and the harp is plain wood with no face -> harp in 'who' (board ref), hand cupped to mouth, summary no longer says axe, seed 4042
+p46: camera pans down 'to the world below' and a crowd of children appears in the last 2 s -> open sky only, fist in the air, camera stays on him, seed 4046
+2026-12-11 08:37:13 FINAL takes: p03=b p18=c (b trimmed at 7.25 s before a jump to an empty kitchen, stretched to 8 s) p32=b p42=b p46=b p48/p49 first take; old takes kept as *_t768a.mp4

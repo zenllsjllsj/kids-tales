@@ -1,0 +1,8 @@
+p31 t768 (batch A): human hand sprinkles salt at ~7 s -> salt out of the shot, seed 4031, re-roll t768b
+p31 t768a (probe): human hand drops beans/herbs, empty shot
+p50 t768a (probe): 2 human farmers walk in at ~5 s ('villagers' in summary)
+p24 t768: Bruno holds TWO cabbages while hinting -> spoon only, seed 4024
+p25 t768: Gus holds TWO cabbages ('ONE cabbage') -> exactly one, seed 4025
+p37 t768: TWO Hatties by the end ('follows behind her') -> side two-shot, fixed places, seed 4037
+p42 t768: human children sit at a table behind Gus -> Gus alone, no humans, seed 4042
+FINAL takes: 24,25,31,37,42 = t768b (copied to t768); 2,8,22,41 = probe t768; 50 = batch A t768 (re-written); rest = batch A t768. Rejected: p31 t768a (probe) + t768a2 (batch A), p50 t768a, p24/25/37/42 t768a

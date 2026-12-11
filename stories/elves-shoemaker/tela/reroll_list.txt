@@ -1,0 +1,6 @@
+p45 candidate: hats only appear halfway (ELVES_NEW now says hats on their heads; re-roll if p46/p48 come out right)
+p01: garbled shop sign + a child in the window -> empty street glide, no 'shop' (re-roll). p15/p49 text changed the same way (re-roll if they show a sign). p48 fixed before batch B.
+p15: garbled sign over the shop, as expected (old text) -> rooftops-and-dawn text already in story.py (re-roll)
+p38: tiny shoe not visible -> pair of tiny shoes on his open palm (re-roll). p40: gifts red/blue/black, not red+green -> colours named (re-roll)
+p49: old text -> night crowd + garbled sign over the door -> tight doorway text (re-roll)
+elf batch: p30 a big human hand with a hammer enters at the end -> elf-sized hammer in his own hands (re-roll); p42 four coats red/blue/white -> gift colours named (re-roll); p46/p48 hats OK from frame 1 -> re-roll p45

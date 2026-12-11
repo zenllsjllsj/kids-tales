@@ -1,0 +1,4 @@
+p22 t768a: open waistcoat showed the belly + Fizz held a real red coat
+p17 t768a: blue woven cloth on the loom behind Bean; p18 t768a: a second emperor walked in (door entry)
+p32 t768a: crowned people in the crowd + garbled shop sign
+FINAL takes: 17,18,22,32 = t768b (copied to t768); 5,9,28,31,33,50 = probe t768; rest = batch A t768. Rejected kept as t768a. p32b keeps a tiny background crown in the first 2 s (accepted).

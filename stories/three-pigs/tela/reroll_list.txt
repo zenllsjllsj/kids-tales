@@ -1,0 +1,10 @@
+p01: Penny lost her hard hat (seed 1001) -> re-roll with hat in shot text
+p25: Penny shut the door with herself OUTSIDE, Pop started inside (seed 1025) -> re-roll with new staging
+p24: OK (weak blow, autumn trees) keep
+p02: garbled writing on the signpost (seed 1002) -> re-roll, signpost removed
+p03-p08: OK
+p09: TWO Pennys pushing the wheelbarrow (seed 1009) -> re-roll, side view alone
+p10-p16: OK
+p29-p38, p40: OK
+p39: Penny on the ground next to Wally instead of up the tree (seed 1039) -> re-roll, low angle
+swapped: p01 p02 p09 p25 p39 = t768b (originals kept as _t768a)

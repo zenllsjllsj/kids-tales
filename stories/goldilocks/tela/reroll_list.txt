@@ -1,0 +1,7 @@
+7 probe: walked towards camera, Papa came back as a bear with shirt + apron straps -> side view left to right
+40 probe: two Baby Bears for 4 s, Goldie only appears halfway -> Goldie asleep from frame 1 + 'only bear' retention
+7 batchA t768 (side view) = GOOD, keep; 48 was missing from batch A -> added to reroll chain (t768b, copy to t768)
+29 batchA: a second girl (brown hair, blue dress) appears in the bedroom at the end -> indoor stairs only, no door reveal + 'only person' retention
+41 batchA: 'someone in front of her' became a dark-haired human head at the left edge -> three bears in shot from frame 1
+42 batchA: two Goldies side by side -> two-shot with Mama Bear + 'one girl' retention
+FINAL takes: 29,40,41,42,48 = t768b (copied to t768); 2,25,27,30,45,50 = probe t768; 7 = batchA t768 (side view); rest = batchA t768

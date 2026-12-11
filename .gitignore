@@ -1,0 +1,23 @@
+# Media and generated files stay on the local disk only (~17 GB): videos, boards, voices, music, QC sheets
+*.mp4
+*.mov
+*.wav
+*.flac
+*.m4a
+*.png
+*.jpg
+!stories/*/boards/cast.jpg
+*.ttf
+*.csv
+*.log
+*.ass
+*.bak
+*.pyc
+__pycache__/
+stories/*/out/work/
+stories/*/audio/
+stories/*/qc/
+# per-part tela renders, logs and prompts; keep only the QC / re-roll notes
+stories/*/tela/*
+!stories/*/tela/reroll_list.txt
+!stories/*/tela/reroll_parts.txt

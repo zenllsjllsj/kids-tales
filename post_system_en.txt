@@ -1,0 +1,32 @@
+I'm making 2-minute English bedtime stories for kids (ages 3–8) in a 3D cartoon style, fully local on a mid-range PC. No cloud, no subscriptions.
+
+Two episodes are done (The Frog Prince, The Tortoise and the Hare) and a third (The Lion and the Mouse) is in preview. Here's the setup 👇
+
+🖥️ HARDWARE
+• GPU: RTX 5060 Ti 16 GB
+• CPU: AMD Ryzen 5 7500F
+• RAM: 32 GB
+• Models on an internal 1 TB NVMe (Lexar NQ790)
+• Windows 11 + ComfyUI 0.42 portable
+
+🎬 PIPELINE
+1. Characters: Qwen-Image 2.1 Turbo draws 3 candidates per character (1792×2304). I pick one, and it becomes the reference picture for every scene.
+2. Voices: Microsoft neural TTS + Rubber Band pitch shifting gives each animal its own voice. Same narrator every episode.
+3. Video: MiniMax H3 through the LongMai MiniMax Studio V3.3.1 workflow (thanks to Mai Hirunwat). Realism LoRA off for the cartoon look. Force Audio makes the lips follow the dialogue, even with two characters talking in one shot.
+• Stage 1: 864×480 preview, about 2.5–3 min per 8-second scene
+• Stage 2: latent upscale to 1920×1080, 24 fps, about 8–9 min per scene
+4. Sound: Stable Audio Open 1.0 for ambience and effects, ACE-Step v1 3.5B for the music.
+5. Edit: Python + FFmpeg, with word-by-word highlighted subtitles and loudness set to -15 LUFS.
+
+⏱️ ONE EPISODE (14 scenes × 8 s = 2:00)
+Characters ~10 min → preview ~40 min → upscale ~2.5–3 h → sound + edit ~15 min
+
+💡 LESSONS
+• Keep the big models on an internal NVMe, not a USB drive. A 5-second clip went from 28 min to about 4 min.
+• 32 GB RAM is the real limit for Stage 2. I restart ComfyUI between scenes and retry a scene by itself if it crashes.
+• Two characters in a close shot sometimes turn into twins. Writing "ONE lion and ONE mouse, no other animals" in the shot text fixes it.
+• 48 fps interpolation runs out of RAM on 32 GB, so I stay at 24 fps.
+
+All stories are public-domain fables with original character designs.
+
+#ComfyUI #MiniMaxH3 #AIAnimation #KidsStories #LocalAI #RTX5060Ti #QwenImage

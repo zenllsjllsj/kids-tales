@@ -1,0 +1,18 @@
+subject_definitions:
+<Subject 1> is Lily, a 6-year-old girl with curly brown hair in two puffs, big round brown eyes, rosy cheeks, a yellow raincoat and red rain boots.
+<Subject 2> is Biscuit, a small fluffy white puppy with floppy ears and a blue collar.
+
+summary:
+[reference generation] 3D animated feature-film style, stylized cartoon characters with big expressive eyes and soft rounded shapes, bright cheerful colors, soft cinematic sunlight. In a sunny flower garden, Lily spots a blue butterfly and happily shows it to her puppy Biscuit.
+
+retention_analysis:
+Keep the same Lily (curly hair puffs, yellow raincoat, red boots) and the same white puppy with the blue collar for the whole clip. Lily stays on the left, Biscuit on the right.
+
+detailed_description:
+[Shot 1 | 0.0-5.0s] 3D animated feature-film style. Medium shot at child eye level. <Subject 1> (S1) kneels on the grass beside <Subject 2> among colorful tulips. A blue butterfly flutters past; <Subject 1> points up at it with her right hand, smiles wide and (S1), in a bright cheerful child voice, says: <d>[English] Look, Biscuit! A butterfly!</d> <Subject 2> looks up, wags his tail and gives one happy bark.
+
+overall_soundscape:
+birds chirping, soft breeze, gentle garden ambience
+
+non_diegetic_music:
+none
