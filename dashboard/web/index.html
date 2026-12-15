@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tela Kids</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231c2331'/%3E%3Cpath d='M12 9l12 7-12 7z' fill='%23f5c842'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z" fill="#f5c842"/></svg></div>
+      <div><b>TELA <span>KIDS</span></b><small data-t="brand_sub"></small></div>
+    </div>
+    <div class="row">
+      <select id="lang"><option value="th">ไทย</option><option value="en">English</option></select>
+      <button class="iconbtn" id="theme" title="theme"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+    </div>
+    <div>
+      <div class="navh" data-t="nav_workspace"></div>
+      <nav class="nav">
+        <a href="#/" data-nav="library"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span data-t="nav_library"></span></a>
+        <a href="#/jobs" data-nav="jobs"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span data-t="nav_jobs"></span><span class="cnt" id="qcount" hidden></span></a>
+        <a href="#/fixes" data-nav="fixes"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg><span data-t="nav_fixes"></span><span class="cnt" id="fcount" hidden></span></a>
+      </nav>
+    </div>
+    <div>
+      <div class="navh" data-t="nav_tools"></div>
+      <nav class="nav">
+        <a href="#/settings" data-nav="settings"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg><span data-t="nav_settings"></span></a>
+      </nav>
+    </div>
+    <div class="foot">kids-tales<br>tela v0.5.8 · MiniMax-H3</div>
+  </aside>
+  <main class="main">
+    <div class="top" id="top"></div>
+    <div id="view"></div>
+  </main>
+</div>
+<script src="/i18n.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

@@ -15,9 +15,9 @@ import kt
 
 TITLE_SEC, END_SEC = 3.5, 4.5  # same as assemble.py
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FROG = r"F:\EA Gold\frog-prince\out\youtube.txt"
+FROG = __import__("paths").C["frog_youtube"]   # episode 1 lives outside this repo; "" = not on this PC
 ORDER = ["tortoise-hare", "lion-mouse", "three-pigs", "little-red-hen", "elves-shoemaker", "ugly-duckling",
-         "goldilocks", "stone-soup", "emperors-new-clothes", "jack-beanstalk"]
+         "goldilocks", "stone-soup", "emperors-new-clothes", "jack-beanstalk", "golden-goose", "boy-cried-wolf", "ant-grasshopper"]
 
 
 def mmss(t):

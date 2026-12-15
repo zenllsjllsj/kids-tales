@@ -1,0 +1,14 @@
+{
+ "backend": "claude",
+ "model": "opus",
+ "title": "The Monkey and the Crocodile",
+ "approved": false,
+ "history": [
+  {
+   "at": "2026-12-15 09:53:21",
+   "revise": ""
+  }
+ ],
+ "rounds": 1,
+ "ok": true
+}

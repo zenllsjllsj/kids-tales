@@ -90,6 +90,30 @@ python post_meta.py --all                                   # ข้อควา
 | ตัดต่อ + share copy + ข้อความโพสต์ | ~15 นาที |
 | **รวม (GPU ว่าง)** | **~5–6 ชม. ต่อเรื่อง** |
 
+## ติดตั้งบนเครื่องอื่น
+ดูขั้นตอนใน [INSTALL.md](INSTALL.md) ซึ่งใช้ `setup\install.ps1` ติดตั้ง และ `python setup\setup.py doctor` ตรวจเครื่อง
+- path ทั้งหมดอ่านจาก `config.json` ผ่าน `engine/paths.py` ไฟล์ `config.json` ไม่เข้า git ส่วนตัวอย่างอยู่ที่ `config.example.json`
+- รายชื่อโมเดล ขนาด และ SHA256 อยู่ใน `setup/models.json`
+- โค้ดที่เคยยืมจากโปรเจกต์อื่นย้ายเข้ามาใน repo แล้ว:
+  - `engine/comfy.py` และ `engine/stills.py` (เดิมอยู่ใน kids-story)
+  - `tools/capped_run.py`
+  - `tools/comfy_start.ps1`
+  - `engine/comfy_templates/` (เทมเพลต LongMai ของตอนที่ 2)
+
+## แดชบอร์ด Tela Kids (หน้าจอดู/ตรวจ/สั่งงาน)
+
+```powershell
+.\telakids.ps1 start      # http://localhost:3600  (-DryRun = งานเรนเดอร์เป็นของปลอม ไม่ใช้ GPU)
+.\telakids.ps1 status | open | stop | restart
+```
+
+- โค้ดอยู่ใน `dashboard/` ใช้ Python มาตรฐานล้วน ไม่ต้องลงอะไรเพิ่ม และเปิดให้เข้าได้จากเครื่องนี้เท่านั้น (127.0.0.1)
+- **คลังเรื่อง**: ทุกเรื่องพร้อมขั้นตอน บท → เสียง → นักแสดง → เพลง → เรนเดอร์ → ตรวจ → ตัดต่อ → โพสต์
+- **ไทม์ไลน์**: ทุกฉากแยกตามองก์, เล่น/เทียบ A-B เทค, ผ่าน/ต้องแก้, ใช้เทคนี้, แก้ shot text/seed, ทำเทคใหม่, เรนเดอร์ฉากที่ขาด, QC grid, ตัดต่อ
+- ข้อมูลที่เขียนลงเรื่อง: `review.json` (ผลตรวจ คำขอแก้ และ seed ของเทคใหม่), `overrides.json` (shot text/seed ที่แก้จากหน้าจอ โดย `kt.load` จะรวมเข้า PARTS ให้เอง), บรรทัดใหม่ใน `tela/reroll_list.txt` เมื่อกด "ใช้เทคนี้"
+- งานที่ใช้ GPU ทุกงานเรียกผ่าน `tela_render.py` (ใช้ cap, ประตู commit และการรอ ComfyUI แบบเดิม) ทำทีละงาน และจะเริ่มก็ต่อเมื่อ GPU ว่างครบ `quiet_s` วินาที คือไม่มี tela, ComfyUI หรือสคริปต์ GPU ของโปรเจกต์ใดรันอยู่ ปุ่มหยุดจะฆ่าเฉพาะ PID ที่แดชบอร์ดเริ่มเอง
+- คิวและ log: `dashboard/state/jobs.json`, `stories/<slug>/tela/dash_<id>.log`
+
 ## สเปค tela บนเครื่องนี้
 
 - RTX 5060 Ti 16 GB · RAM 31.4 GB (commit limit 58.4 GB) · โมเดลอยู่บน E: (NVMe)

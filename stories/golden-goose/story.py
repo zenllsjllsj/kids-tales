@@ -310,8 +310,10 @@ PARTS = {
              "a cheerful whistle, stumbling footsteps, a honk",
              retention=keep("tom", "goose", "molly", "polly", extra=ONE_GOOSE + NOBODY)),
     23: part(["tom", "goose", "molly", "polly"], f"On {LOC['lane']}, the girls run along behind Tom.",
-             "Wide side view. Tom walks happily from left to right with the golden goose under his arm, and Molly "
-             "and Polly, stuck in a line behind him, hop, skip and stumble along, their arms stretched out.",
+             "Wide side view of ONE line of exactly three people walking from left to right. In the line, from right to left: "
+             "Tom in front on the right with the golden goose under his arm, tall Molly in the middle holding the "
+             "goose's tail feather, and one little Polly at the back on the left holding Molly's apron. They hop, "
+             "skip and stumble along together. Only one little girl with orange hair in the whole shot.",
              "comic hopping, stumbling footsteps, a honk",
              retention=keep("tom", "goose", "molly", "polly", extra=ONE_GOOSE + NOBODY)),
     24: part(["mayor"], f"In {LOC['square']}, the Mayor frowns.",
@@ -413,8 +415,10 @@ PARTS = {
             "Tom on the right blushes and smiles. [{c1}] Pearl says: {q}", PALACE, lead=1.0,
             retention=keep("pearl", "tom", extra=NOBODY)),
     47: say(47, ["tom", "goose"], f"In {LOC['palace']}, Tom says yes.",
-            "Medium close-up. Tom nods happily, holding the golden goose, who honks and flaps her shining wings; "
-            "golden feathers float in the air around them. [{c1}] Tom says: {q}", PALACE, lead=1.2,
+            "Medium-wide side view on the lawn. Tom stands on the left of the frame; the golden goose stands on the "
+            "grass on the right, beside his legs, her head at the height of his belt. Tom nods happily and pats her "
+            "back; she honks and flaps her shining wings, and golden feathers float in the air. One boy and one goose "
+            "with one head, side by side, never overlapping. [{c1}] Tom says: {q}", PALACE, lead=1.2,
             retention=keep("tom", "goose", extra=ONE_GOOSE + NOBODY)),
     48: part(["tom", "brag", "boast"], f"In {LOC['palace']}, Tom gives golden feathers to his brothers.",
              "Medium side view on the lawn. From left to right: Tom holds out two shiny golden feathers; tall skinny "

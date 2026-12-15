@@ -420,3 +420,128 @@ SETTINGS
 - Category: Education (or Film & Animation) · Language: English · Playlist: Kids Tales
 - Thumbnail idea: Jack climbing the giant beanstalk into the clouds (scene 14), big text "MAGIC BEANSTALK!"
 ```
+
+## 12. The Golden Goose
+
+```
+TITLE
+The Golden Goose 🪿✨ | Full Funny Bedtime Story for Kids | Kindness and Sharing
+
+DESCRIPTION
+Bossy Brag and Boast won't share their lunch with a tiny grey man, and BONK! 🌰 But kind little Tom shares his dry bread, and finds a goose with feathers of shining gold! ✨ Anyone who tries to pinch a golden feather gets stuck… and so does anyone who tries to pull them free! 😂 Soon a long, wobbly line is hopping behind Tom, all the way to the palace of a princess who has never laughed.
+A long 3D animated fairy tale with read-along English subtitles: silly, gentle and full of giggles.
+
+⭐ Lesson: kindness and sharing bring good luck, and laughter is the best gift of all.
+👧 For ages 5–10 · Read-along subtitles (each word lights up) help early readers.
+⏱ 6:48 · 3D animated story in English
+
+📖 Chapters
+0:00 Three brothers
+0:27 The little grey man
+1:23 Tom shares
+1:55 The golden goose
+2:19 Stuck!
+4:11 The wobbly parade
+4:43 The princess who never laughed
+5:23 Pearl laughs
+6:19 Golden feathers for everyone
+
+Based on "The Golden Goose" by the Brothers Grimm (public domain), retold with original characters.
+
+🇹🇭 นิทานภาษาอังกฤษสำหรับเด็ก ฉบับเต็ม 7 นาที มีซับไตเติลภาษาอังกฤษไฮไลต์ทีละคำ เหมาะให้ลูกฟังก่อนนอนและฝึกภาษา เรื่องห่านทองคำ ข้อคิด: ความใจดีและการแบ่งปันนำโชคดีมาให้ และเสียงหัวเราะคือของขวัญที่ดีที่สุด
+
+#thegoldengoose #bedtimestory #kidsstory #fairytale #grimm #readalong
+
+TAGS
+the golden goose, golden goose story, brothers grimm for kids, funny fairy tales for kids, sharing story for kids, bedtime stories for kids, stories with moral, read along story, english stories for kids, kids animation, นิทานภาษาอังกฤษ, นิทานก่อนนอน, ห่านทองคำ
+
+SETTINGS
+- Video file: out\the_golden_goose_tela.mp4 (full quality; the _share copy is only for sending around)
+- Audience: Yes, it's made for kids (required by YouTube/COPPA for content aimed at children)
+- Altered or synthetic content: Yes (AI-generated animation and voices)
+- Subtitles: upload out/subs.srt as English captions as well (the burned-in ones stay on the video)
+- Category: Education (or Film & Animation) · Language: English · Playlist: Kids Tales
+- Thumbnail idea: the long wobbly stuck line hopping over a hill behind Tom and the golden goose (scene 33), big text "STUCK!"
+```
+
+## 13. The Boy Who Cried Wolf
+
+```
+TITLE
+The Boy Who Cried Wolf 🐺🐑 | Full Bedtime Story for Kids | Always Tell the Truth
+
+DESCRIPTION
+Sam the shepherd boy is SO bored watching the sheep… so he shouts "Wolf!" just for fun. 🐺 Everyone runs up the hill — but there's no wolf! He does it again… and then one day a real wolf comes. 😮 Will anyone believe him now?
+A long 3D animated Aesop fable with read-along English subtitles and a gentle ending: the wolf only chases the sheep away, Sam says sorry, and everyone helps him bring every sheep home.
+
+⭐ Lesson: always tell the truth, so people will believe you when it really matters.
+👧 For ages 3–8 · Read-along subtitles (each word lights up) help early readers.
+⏱ 6:48 · 3D animated story in English
+
+📖 Chapters
+0:00 Sam and Woolly
+0:43 A bored shepherd
+1:23 The first trick
+2:43 The second trick
+3:55 The real wolf
+5:23 Sorry
+5:55 Finding the sheep
+
+Based on Aesop's fable "The Boy Who Cried Wolf" (public domain), retold with original characters.
+
+🇹🇭 นิทานภาษาอังกฤษสำหรับเด็ก ฉบับเต็ม 7 นาที มีซับไตเติลภาษาอังกฤษไฮไลต์ทีละคำ เหมาะให้ลูกฟังก่อนนอนและฝึกภาษา เรื่องเด็กเลี้ยงแกะ ข้อคิด: พูดความจริงเสมอ คนอื่นจะได้เชื่อเราเมื่อถึงเวลาสำคัญ
+
+#theboywhocriedwolf #bedtimestory #kidsstory #aesopfables #honesty #readalong
+
+TAGS
+the boy who cried wolf, boy who cried wolf story, aesop fables for kids, honesty story for kids, bedtime stories for kids, stories with moral, read along story, english stories for kids, kids animation, นิทานภาษาอังกฤษ, นิทานก่อนนอน, เด็กเลี้ยงแกะ
+
+SETTINGS
+- Video file: out\the_boy_who_cried_wolf_tela.mp4 (full quality; the _share copy is only for sending around)
+- Audience: Yes, it's made for kids (required by YouTube/COPPA for content aimed at children)
+- Altered or synthetic content: Yes (AI-generated animation and voices)
+- Subtitles: upload out/subs.srt as English captions as well (the burned-in ones stay on the video)
+- Category: Education (or Film & Animation) · Language: English · Playlist: Kids Tales
+- Thumbnail idea: Sam shouting from the hilltop with the sly grey wolf peeking from the ferns (scenes 11 + 32), big text "WOLF!"
+```
+
+## 14. The Ant and the Grasshopper
+
+```
+TITLE
+The Ant and the Grasshopper 🐜🎻 | Full Bedtime Story for Kids | Plan Ahead and Share
+
+DESCRIPTION
+All summer long, Hopper the grasshopper plays his fiddle and dances 🎻 while Annie and Andy the ants carry seeds, one by one, to their cosy anthill. 🐜 "Winter is ages away!" laughs Hopper… until the snow comes. ❄️
+A long 3D animated Aesop fable with read-along English subtitles and a warm ending: the ants share, Hopper says sorry, and the anthill fills with music all winter.
+
+⭐ Lesson: work hard and plan ahead, and always be kind enough to share.
+👧 For ages 3–8 · Read-along subtitles (each word lights up) help early readers.
+⏱ 6:48 · 3D animated story in English
+
+📖 Chapters
+0:00 A summer meadow
+1:07 Busy little ants
+2:19 Autumn
+3:15 Winter
+4:27 Knock, knock
+5:31 Music in the anthill
+6:03 Spring
+
+Based on Aesop's fable "The Ant and the Grasshopper" (public domain), retold with original characters.
+
+🇹🇭 นิทานภาษาอังกฤษสำหรับเด็ก ฉบับเต็ม 7 นาที มีซับไตเติลภาษาอังกฤษไฮไลต์ทีละคำ เหมาะให้ลูกฟังก่อนนอนและฝึกภาษา เรื่องมดกับตั๊กแตน ข้อคิด: ขยันและเตรียมพร้อม และรู้จักแบ่งปัน
+
+#theantandthegrasshopper #bedtimestory #kidsstory #aesopfables #sharing #readalong
+
+TAGS
+the ant and the grasshopper, ant and grasshopper story, aesop fables for kids, sharing story for kids, bedtime stories for kids, stories with moral, read along story, english stories for kids, kids animation, นิทานภาษาอังกฤษ, นิทานก่อนนอน, มดกับตั๊กแตน
+
+SETTINGS
+- Video file: out\the_ant_and_the_grasshopper_tela.mp4 (full quality; the _share copy is only for sending around)
+- Audience: Yes, it's made for kids (required by YouTube/COPPA for content aimed at children)
+- Altered or synthetic content: Yes (AI-generated animation and voices)
+- Subtitles: upload out/subs.srt as English captions as well (the burned-in ones stay on the video)
+- Category: Education (or Film & Animation) · Language: English · Playlist: Kids Tales
+- Thumbnail idea: Hopper shivering in the snow at the anthill's glowing round door (scene 33), big text "KNOCK KNOCK!"
+```

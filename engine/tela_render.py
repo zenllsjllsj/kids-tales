@@ -16,12 +16,13 @@ import subprocess
 import time
 
 import kt
+import paths
 import render
 
-TELA = r"E:\tela\bin\tela.exe"
-CKPT = r"E:\tela\models\diffusion_models\singularity-v2-dmad-nvfp4.safetensors"
-TE = r"E:\tela\models\text_encoders\qwen3vl_32b_minimax_h3_int4.safetensors"
-CAPPED = r"E:\tela\test\capped_run.py"
+TELA = paths.TELA_EXE            # paths come from kids-tales/config.json (engine/paths.py)
+CKPT = paths.TELA_CKPT
+TE = paths.TELA_TE
+CAPPED = paths.CAPPED            # tools/capped_run.py (same file as the old E:\tela\test copy)
 FPS = 24
 
 
@@ -61,7 +62,7 @@ def render_part(S, n, size, seed, tag, vram, cap, no_quotes=False):
            *sum([["--ref", r] for r in refs], []), *audio,
            "--size", size, "--frames", str(frames_for(kt.SECONDS)), "--seed", str(seed),
            "--prompt", "@" + stem + "_prompt.txt", "-o", stem + ".mp4"]
-    env = dict(os.environ, COMFYUI_MODELS=r"E:\ComfyUI-models", TELA_MODELS=r"E:\tela\models",
+    env = dict(os.environ, COMFYUI_MODELS=paths.H3_VAE_ROOT, TELA_MODELS=paths.TELA_MODELS,
                TELA_PREVIEW_PROTO="ansi")
     t0 = time.time()
     res = subprocess.run(["python", CAPPED, str(cap), stem, "--", *cmd], env=env, capture_output=True, text=True)
@@ -83,13 +84,13 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("slug")
     ap.add_argument("parts")
-    ap.add_argument("--size", default="864x480")
+    ap.add_argument("--size", default=paths.C["tela_size"])
     ap.add_argument("--seed", type=int)
     ap.add_argument("--tag", default="t1")
-    ap.add_argument("--vram", default="10gb")  # 10gb: -3 GB host commit vs 8gb (jack-beanstalk 2026-12-10)
-    ap.add_argument("--cap", type=float, default=20)
+    ap.add_argument("--vram", default=paths.C["tela_vram"])  # 10gb: -3 GB host commit vs 8gb (jack-beanstalk 2026-12-10)
+    ap.add_argument("--cap", type=float, default=paths.C["tela_cap_gb"])
     ap.add_argument("--no-quotes", action="store_true", help="leave the spoken words out of the prompt")
-    ap.add_argument("--need-gb", type=float, default=26.0, help="commit free to wait for before each attempt")
+    ap.add_argument("--need-gb", type=float, default=paths.C["tela_need_gb"], help="commit free to wait for before each attempt")
     ap.add_argument("--wait-max", type=float, default=600, help="longest wait (s) for ComfyUI to stop / commit")
     ap.add_argument("--attempts", type=int, default=3)
     a = ap.parse_args()

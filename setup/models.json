@@ -1,0 +1,138 @@
+{
+ "_note": "Every model file the kids-tales workflow uses. dest roots: tela_models, h3_vae_root, comfy_models (= <comfy_root>/ComfyUI/models). Sizes/SHA256 from the Hugging Face API, 2026-12-15.",
+ "tela": {
+  "version": "v0.5.8",
+  "repo": "sfumato-ai/tela",
+  "asset_cu134": "tela-windows-x86_64-cu134.zip",
+  "asset_cu128": "tela-windows-x86_64-cu128.zip",
+  "note": "v0.5.8 is the version every episode was made with. Newer releases exist; change 'version' at your own risk."
+ },
+ "quantize": {
+  "out_nvfp4": "singularity-v2-dmad-nvfp4.safetensors",
+  "out_int4": "singularity-v2-dmad-int4.safetensors",
+  "note": "NVFP4 needs an RTX 50-series (Blackwell, sm_120). Older cards get INT4 (not tested by us)."
+ },
+ "files": [
+  {
+   "group": "tela",
+   "repo": "WarmBloodAban/Minimax-h3_Singularity",
+   "path": "Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors",
+   "dest": "tela_models/source",
+   "name": "Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors",
+   "size": 20967647456,
+   "sha256": "d7637c2c35cd30facd9e93778c491f6d82f91c4a441aecbdb4c384a62a5f3d9f",
+   "gated": false,
+   "why": "MiniMax-H3 Singularity v2 (int8). Input of 'tela quantize'; you may delete it after the NVFP4/INT4 file is built."
+  },
+  {
+   "group": "tela",
+   "repo": "Kijai/MiniMax-H3-experimental",
+   "path": "loras/minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16.safetensors",
+   "dest": "tela_models/source",
+   "name": "minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16.safetensors",
+   "size": 366647000,
+   "sha256": "ddfdd94f4c9a0f32bf3649bb8e98ca20db572e4db6bcd9cca546a5b33ea32d11",
+   "gated": false,
+   "why": "DMAD 4-step distillation LoRA, folded into the quantized checkpoint (6 steps, cfg 1)."
+  },
+  {
+   "group": "tela",
+   "repo": "sfumato-ai/MiniMax-H3-INT4",
+   "path": "text_encoders/qwen3vl_32b_minimax_h3_int4.safetensors",
+   "dest": "tela_models/text_encoders",
+   "name": "qwen3vl_32b_minimax_h3_int4.safetensors",
+   "size": 14725124160,
+   "sha256": "55aa13b2a012ca32f09f1c898e93f66344f3b897559068d11733dabff6ac0a6b",
+   "gated": false,
+   "why": "Qwen3-VL 32B text encoder, INT4, memory-mapped (does not use Windows commit memory)."
+  },
+  {
+   "group": "tela",
+   "repo": "Kijai/MiniMax-H3-experimental",
+   "path": "minimax_h3_video_vae_int8_convrot.safetensors",
+   "dest": "h3_vae_root/vae",
+   "name": "minimax_h3_video_vae_int8_convrot.safetensors",
+   "size": 3171670912,
+   "sha256": "9bb2d96f218c76babd85e0611b85ca8fb330a90546c01a0005e8a58a59593410",
+   "gated": false,
+   "why": "H3 video VAE decoder (int8)."
+  },
+  {
+   "group": "tela",
+   "repo": "Comfy-Org/MiniMax-H3",
+   "path": "vae/minimax_h3_audio_vae_fp32.safetensors",
+   "dest": "h3_vae_root/vae",
+   "name": "minimax_h3_audio_vae_fp32.safetensors",
+   "size": 605254808,
+   "sha256": "8e505d95dd1561d47abd43d4238fd40d9bb1ae9e147ed0a4cba778d76ae4db48",
+   "gated": false,
+   "why": "H3 audio VAE."
+  },
+  {
+   "group": "boards",
+   "repo": "Comfy-Org/Qwen-Image-2.1",
+   "path": "diffusion_models/qwen_image_2.1_turbo_int8_convrot.safetensors",
+   "dest": "comfy_models/diffusion_models",
+   "name": "qwen_image_2.1_turbo_int8_convrot.safetensors",
+   "size": 7256787829,
+   "sha256": "8144a0182964aa8403ad6dbc011db837304167d235161b9aabaa8532e967314c",
+   "gated": false,
+   "why": "Qwen-Image 2.1 Turbo: character boards."
+  },
+  {
+   "group": "boards",
+   "repo": "Comfy-Org/Qwen-Image-2.1",
+   "path": "text_encoders/qwen3vl_8b_int8_convrot.safetensors",
+   "dest": "comfy_models/text_encoders",
+   "name": "qwen3vl_8b_int8_convrot.safetensors",
+   "size": 9350798360,
+   "sha256": "8bfd0f6e12abf2d2d697ecc888e5e90b0d6741d6708f05799f53afa560452e8f",
+   "gated": false,
+   "why": "Qwen-Image 2.1 text encoder."
+  },
+  {
+   "group": "boards",
+   "repo": "Comfy-Org/Qwen-Image-2.1",
+   "path": "vae/qwen_image_2.1_vae_bf16.safetensors",
+   "dest": "comfy_models/vae",
+   "name": "qwen_image_2.1_vae_bf16.safetensors",
+   "size": 675509688,
+   "sha256": "bb21f7473051e1ac368515dd3f2e15cd44d7a11748ee8823e1ddca3e4876b7c9",
+   "gated": false,
+   "why": "Qwen-Image 2.1 VAE."
+  },
+  {
+   "group": "audio",
+   "repo": "stabilityai/stable-audio-open-1.0",
+   "path": "model.safetensors",
+   "dest": "comfy_models/checkpoints",
+   "name": "stable-audio-open-1.0.safetensors",
+   "size": 4853889016,
+   "sha256": "7b20458a071231aaf32613b6fbc7945f28f34dbba4f295bb49bad56f5f66b57e",
+   "gated": true,
+   "why": "Stable Audio Open 1.0: ambience beds and sound effects. GATED: accept the licence on huggingface.co and set HF_TOKEN."
+  },
+  {
+   "group": "audio",
+   "repo": "google-t5/t5-base",
+   "path": "model.safetensors",
+   "dest": "comfy_models/text_encoders",
+   "name": "t5_base.safetensors",
+   "size": 891646390,
+   "sha256": "a90903540cc02cbeb7ff9f823f1a80eb778c7e22426a0e620b01c77a5ec8f5b4",
+   "gated": false,
+   "why": "T5-base text encoder for Stable Audio."
+  },
+  {
+   "group": "audio",
+   "repo": "Comfy-Org/ACE-Step_ComfyUI_repackaged",
+   "path": "all_in_one/ace_step_v1_3.5b.safetensors",
+   "dest": "comfy_models/checkpoints",
+   "name": "ace_step_v1_3.5b.safetensors",
+   "size": 7699743341,
+   "sha256": "f07cad74c4adce52ca14ca1bdf74cf3c14cbafb0823b95eca4459467fa369f40",
+   "gated": false,
+   "why": "ACE-Step v1 3.5B: music."
+  }
+ ]
+}

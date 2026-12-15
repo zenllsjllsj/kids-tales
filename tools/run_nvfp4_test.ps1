@@ -1,12 +1,15 @@
-﻿param([string]$Name = "lily_tela_nvfp4", [int]$Frames = 124, [string]$Size = "864x480", [double]$CapGB = 24, [string]$Vram = "12gb")
-# One tela render with the baked v2+DMAD NVFP4 checkpoint, under a hard Job Object memory cap.
-$env:COMFYUI_MODELS = 'E:\ComfyUI-models'
-$env:TELA_MODELS = 'E:\tela\models'
-$env:TELA_PREVIEW_PROTO = 'ansi'
-$capped = "E:\tela\test\capped_run.py"
-python $capped $CapGB "E:\tela\test\$Name" -- E:\tela\bin\tela.exe render `
-  --checkpoint E:\tela\models\diffusion_models\singularity-v2-dmad-nvfp4.safetensors --lora none `
-  --text-encoder E:\tela\models\text_encoders\qwen3vl_32b_minimax_h3_int4.safetensors `
+# Quick tela smoke test (Lily, 5 s at 864x480) with the paths from kids-tales\config.json.
+#   powershell -File tools\run_nvfp4_test.ps1 [-Name lily_test] [-Frames 121] [-Size 864x480] [-CapGB 25] [-Vram 12gb]
+param([string]$Name = 'lily_test', [int]$Frames = 121, [string]$Size = '864x480', [double]$CapGB = 25, [string]$Vram = '12gb')
+$here = $PSScriptRoot
+$p = (& python -c "import sys,json; sys.path.insert(0, r'$here\..\engine'); import paths; print(json.dumps({'exe': paths.TELA_EXE, 'ckpt': paths.TELA_CKPT, 'te': paths.TELA_TE, 'models': paths.TELA_MODELS, 'vae': paths.H3_VAE_ROOT, 'capped': paths.CAPPED}))") | ConvertFrom-Json
+$out = Join-Path $here 'test_out'
+New-Item -ItemType Directory -Force $out | Out-Null
+$env:COMFYUI_MODELS = $p.vae
+$env:TELA_MODELS = $p.models
+python $p.capped $CapGB "$out\$Name" -- $p.exe render `
+  --checkpoint $p.ckpt --lora none --text-encoder $p.te `
   --sampler er_sde --steps 6 --cfg 1.0 --spark on --vram-budget $Vram `
-  --size $Size --frames $Frames --audio generate --seed 20261006 `
-  --prompt "@E:\tela\test\lily_prompt.txt" -o "E:\tela\test\$Name.mp4"
+  --size $Size --frames $Frames --seed 42 --audio generate `
+  --prompt "@$here\lily_prompt.txt" -o "$out\$Name.mp4"
+Write-Output "output: $out\$Name.mp4 (log: $out\$Name.log)"

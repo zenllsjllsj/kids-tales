@@ -11,12 +11,14 @@ import time
 import urllib.request
 import uuid
 
+import paths
+
 ENGINE = os.path.dirname(os.path.abspath(__file__))
 HOME = os.path.dirname(ENGINE)
-COMFY = r"F:\AI-Tools\ComfyUI_windows_portable\ComfyUI"
+COMFY = paths.COMFY
 OUTPUT = os.path.join(COMFY, "output")
-SERVER = "http://127.0.0.1:8188"
-TEMPLATES = os.path.join(COMFY, "user", "default", "kids_tales")   # API prompts exported from the Cartoon Kids preset
+SERVER = paths.COMFY_SERVER
+TEMPLATES = os.path.join(ENGINE, "comfy_templates")   # LongMai Stage 1/2 API graphs (old render.py path, ep. 2)   # API prompts exported from the Cartoon Kids preset
 LATENTS = os.path.join(OUTPUT, "LongMai", "stage1_latent")
 SECONDS = 8
 
@@ -39,6 +41,14 @@ def load(slug):
     spec.loader.exec_module(m)
     m.SLUG, m.ROOT = slug, os.path.dirname(path)
     m.VOICES = {"N": NARRATOR, **m.VOICES}
+    # per-part edits saved from the dashboard (stories/<slug>/overrides.json: {"12": {"shot": ..., "seed": 5012}})
+    ov = os.path.join(m.ROOT, "overrides.json")
+    if os.path.exists(ov) and hasattr(m, "PARTS"):
+        with open(ov, encoding="utf-8") as f:
+            for n, fields in json.load(f).items():
+                if int(n) in m.PARTS:
+                    m.PARTS[int(n)].update({k: v for k, v in fields.items()
+                                            if k in ("shot", "summary", "retention", "seed", "sound")})
     return m
 
 
@@ -99,11 +109,12 @@ def restart_comfy(wait=900, lean=True, fast_disk=True):
         flags += ["--fast-disk"]  # counts against Windows commit (part 9 crashed at 36.6 GB without it)
     if lean:
         flags += ["--disable-assets", "--disable-all-custom-nodes", "--whitelist-custom-nodes", *LEAN_NODES]
-    arglist = ",".join(f"'{a}'" for a in ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File",
-                                          "F:\\AI-Tools\\ComfyUI_windows_portable\\run_logged.ps1", *flags])
+    custom = paths.C["comfy_launcher"]   # this PC: ComfyUI's own run_logged.ps1 (takes the flags only)
+    launch = ([custom] if custom else [os.path.join(paths.HOME, "tools", "comfy_start.ps1"), "-Root", paths.COMFY_ROOT])
+    arglist = ",".join(f"'{a}'" for a in ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", *launch, *flags])
     ps = ("$p = Get-CimInstance Win32_Process -Filter \"Name='python.exe'\" | Where-Object { $_.CommandLine -like "
           "'*ComfyUI\\main.py*' }; $p | ForEach-Object { Stop-Process -Id $_.ProcessId -Force }; Start-Sleep 4; "
-          "Start-Process powershell -WindowStyle Minimized -WorkingDirectory 'F:\\AI-Tools\\ComfyUI_windows_portable' "
+          f"Start-Process powershell -WindowStyle Minimized -WorkingDirectory '{paths.COMFY_ROOT}' "
           f"-ArgumentList {arglist}")
     subprocess.run(["powershell", "-NoProfile", "-Command", ps], check=True)
     t0 = time.time()

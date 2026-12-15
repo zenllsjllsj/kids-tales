@@ -1,4 +1,4 @@
-"""Character reference boards (Qwen-Image 2.1 Turbo, via the kids-story engine's stills.py).
+"""Character reference boards (Qwen-Image 2.1 Turbo, via engine/stills.py).
 
   python boards.py <slug>               -> stories/<slug>/boards/<char>_s<seed>.png + contact.jpg (3 seeds each)
   python boards.py <slug> pick zip=23 toby=11 ...   -> copies the picks to boards/<char>.png (the H3 references);
@@ -12,7 +12,6 @@ import sys
 
 import kt
 
-sys.path.insert(0, r"F:\EA Gold\kids-story\engine")
 import comfy  # noqa: E402
 import stills  # noqa: E402
 

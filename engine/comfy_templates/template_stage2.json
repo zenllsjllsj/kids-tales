@@ -1,0 +1,1802 @@
+{
+ "7": {
+  "inputs": {
+   "model": [
+    "500:183",
+    0
+   ],
+   "LoraLoaderState": "{\"version\":1,\"sep\":\", \",\"cacheMode\":\"last\",\"loras\":[{\"name\":\"MINIMAX\\\\Turbo\\\\minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[]},{\"name\":\"MINIMAX\\\\Skin\\\\h3-realism-people-t2v-i2v-r2v.safetensors\",\"on\":false,\"sm\":0.75,\"sc\":0.75,\"triggers\":[]},{\"name\":\"MINIMAX\\\\Turbo\\\\minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[]},{\"name\":\"MINIMAX\\\\Motion\\\\Motion_Repair_V2.safetensors\",\"on\":false,\"sm\":0.6,\"sc\":0.6,\"triggers\":[]},{\"name\":\"MINIMAX\\\\Action\\\\H3_Combat_V2.safetensors\",\"on\":false,\"sm\":0.8,\"sc\":0.8,\"triggers\":[]},{\"name\":\"MINIMAX\\\\Action\\\\GunFu.safetensors\",\"on\":false,\"sm\":0.9,\"sc\":0.9,\"triggers\":[]},{\"name\":\"\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[]}]}"
+  },
+  "class_type": "PixaromaLoraLoader",
+  "_meta": {
+   "title": "LoRA Stage 1 — ใช้เจนภาพและการเคลื่อนไหว"
+  }
+ },
+ "8": {
+  "inputs": {
+   "model": [
+    "500:183",
+    0
+   ],
+   "LoraLoaderState": "{\"version\":1,\"sep\":\", \",\"cacheMode\":\"last\",\"loras\":[{\"name\":\"MINIMAX\\\\Turbo\\\\minimax_h3_DMAD_4step_full_lora_avg_rank_39_bf16.safetensors\",\"on\":true,\"sm\":1,\"sc\":1,\"triggers\":[]},{\"name\":\"MINIMAX\\\\Skin\\\\h3-realism-people-t2v-i2v-r2v.safetensors\",\"on\":false,\"sm\":0.75,\"sc\":0.75,\"triggers\":[]},{\"name\":\"MINIMAX\\\\Stage2\\\\minimax_h3_lms_v1.0_r64.safetensors\",\"on\":false,\"sm\":1,\"sc\":1,\"triggers\":[]}]}"
+  },
+  "class_type": "PixaromaLoraLoader",
+  "_meta": {
+   "title": "LoRA Stage 2 — ใช้ตอนอัปสเกล · ปิดตัวไหนก็ไม่กระทบ Stage 1"
+  }
+ },
+ "10": {
+  "inputs": {
+   "media_state": "[]",
+   "Open loader…": null,
+   "+ Native-output splitter": null
+  },
+  "class_type": "MiniMaxH3MediaLoader",
+  "_meta": {
+   "title": "ใส่ภาพ/วิดีโอ/เสียงอ้างอิง (ไม่ใส่ก็ได้)"
+  }
+ },
+ "13": {
+  "inputs": {
+   "prompt": "subject_definitions:\n<Subject 1> is Lily, a 6-year-old girl with curly brown hair in two puffs, big round brown eyes, rosy cheeks, a yellow raincoat and red rain boots.\n<Subject 2> is Biscuit, a small fluffy white puppy with floppy ears and a blue collar.\n\nsummary:\n[reference generation] 3D animated feature-film style, stylized cartoon characters with big expressive eyes and soft rounded shapes, bright cheerful colors, soft cinematic sunlight. In a sunny flower garden, Lily spots a blue butterfly and happily shows it to her puppy Biscuit.\n\nretention_analysis:\nKeep the same Lily (curly hair puffs, yellow raincoat, red boots) and the same white puppy with the blue collar for the whole clip. Lily stays on the left, Biscuit on the right.\n\ndetailed_description:\n[Shot 1 | 0.0-5.0s] Medium shot at child eye level. Lily kneels on the grass beside Biscuit among colorful tulips. A blue butterfly flutters past; Lily points up at it with her right hand, smiles wide and says in clear English, \"Look, Biscuit! A butterfly!\" Biscuit looks up, wags his tail and gives one happy bark.\n\noverall_soundscape:\nbirds chirping, soft breeze, gentle garden ambience\n\nnon_diegetic_music:\nnone",
+   "references": [
+    "500:68:12",
+    0
+   ]
+  },
+  "class_type": "H3PromptIDE",
+  "_meta": {
+   "title": "Prompt (ไม่ต้องใส่ trigger word — ใส่ในช่องด้านบนแทน)"
+  }
+ },
+ "28": {
+  "inputs": {
+   "filename_prefix": [
+    "500:90",
+    0
+   ],
+   "format": "mp4",
+   "format.codec": "h264",
+   "format.codec.encoding": "auto",
+   "codec": "auto",
+   "video": [
+    "500:195",
+    0
+   ]
+  },
+  "class_type": "SaveVideo",
+  "_meta": {
+   "title": "บันทึก Preview Stage 1 (ชื่อ …_preview)"
+  }
+ },
+ "43": {
+  "inputs": {
+   "filename_prefix": [
+    "500:90",
+    1
+   ],
+   "format": "mp4",
+   "format.codec": "h264",
+   "format.codec.encoding": "auto",
+   "codec": "auto",
+   "video": [
+    "500:198",
+    0
+   ]
+  },
+  "class_type": "SaveVideo",
+  "_meta": {
+   "title": "บันทึกวิดีโอสุดท้าย 24 fps (ชื่อ …_24fps)"
+  }
+ },
+ "45": {
+  "inputs": {
+   "seed": 7252729524602
+  },
+  "class_type": "easy seed",
+  "_meta": {
+   "title": "🎲 Seed Stage 1 — กดปุ่มเพื่อสุ่มใหม่ (Run ซ้ำไม่เปลี่ยน)"
+  }
+ },
+ "57": {
+  "inputs": {
+   "filename_prefix": [
+    "500:90",
+    2
+   ],
+   "format": "mp4",
+   "format.codec": "h264",
+   "format.codec.encoding": "auto",
+   "codec": "auto",
+   "video": [
+    "500:200",
+    0
+   ]
+  },
+  "class_type": "SaveVideo",
+  "_meta": {
+   "title": "บันทึกวิดีโอสุดท้าย 48 fps (ชื่อ …_48fps)"
+  }
+ },
+ "66": {
+  "inputs": {
+   "label_json": "{\"text\": \"LongMai MiniMax · Studio V3.3.1 ⚡\", \"fontSize\": 56, \"fontFamily\": \"Arial\", \"fontColor\": \"#ffffff\", \"textAlign\": \"left\", \"backgroundColor\": \"transparent\", \"padding\": 10, \"borderRadius\": 6, \"opacity\": 1, \"fontWeight\": \"bold\", \"lineHeight\": 1}"
+  },
+  "class_type": "PixaromaLabel",
+  "_meta": {
+   "title": "Label Pixaroma"
+  }
+ },
+ "67": {
+  "inputs": {
+   "label_json": "{\"text\": \"สูตร LongMai: DMAD LoRA ทั้ง 2 Stage · er_sde · Stage 2 แบบ Tiled 1 step · VAE int8 · 48 fps RIFE (การ์ดทุกรุ่น) · Force Audio · สมจริง (เปิดไว้) · 🔔\", \"fontSize\": 22, \"fontFamily\": \"Arial\", \"fontColor\": \"#cfcfcf\", \"textAlign\": \"left\", \"backgroundColor\": \"transparent\", \"padding\": 10, \"borderRadius\": 6, \"opacity\": 1, \"fontWeight\": \"bold\", \"lineHeight\": 1}"
+  },
+  "class_type": "PixaromaLabel",
+  "_meta": {
+   "title": "Label Pixaroma"
+  }
+ },
+ "80": {
+  "inputs": {
+   "image": "(ไม่ใช้)"
+  },
+  "class_type": "LongMaiOptionalImage",
+  "_meta": {
+   "title": "🎬 ภาพเฟรมแรก (First Frame) · เปิดสวิตช์ใน Engine"
+  }
+ },
+ "82": {
+  "inputs": {
+   "image": "(ไม่ใช้)"
+  },
+  "class_type": "LongMaiOptionalImage",
+  "_meta": {
+   "title": "🎬 ภาพเฟรมสุดท้าย (Last Frame) · เปิดสวิตช์ใน Engine"
+  }
+ },
+ "169": {
+  "inputs": {
+   "seed": 444
+  },
+  "class_type": "easy seed",
+  "_meta": {
+   "title": "🎲 Seed Stage 2 — สุ่มเฉพาะอัปสเกลใหม่ (preview / ท่าทาง / เสียงเหมือนเดิม)"
+  }
+ },
+ "501": {
+  "inputs": {
+   "enable": true,
+   "image_long_edge": 1024,
+   "video_short_edge": 480,
+   "video_seconds": 2,
+   "audio_seconds": 0,
+   "references": [
+    "10",
+    0
+   ]
+  },
+  "class_type": "LongMaiRefLimit",
+  "_meta": {
+   "title": "🛡️ LongMai Ref Limit (ย่อ ref กัน VRAM ล้น)"
+  }
+ },
+ "500:1": {
+  "inputs": {
+   "unet_name": "MinimaxH3\\Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors",
+   "weight_dtype": "default"
+  },
+  "class_type": "UNETLoader",
+  "_meta": {
+   "title": "Base Model"
+  }
+ },
+ "500:2": {
+  "inputs": {
+   "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+   "type": "minimax",
+   "device": "default"
+  },
+  "class_type": "CLIPLoader",
+  "_meta": {
+   "title": "Text Encoder"
+  }
+ },
+ "500:3": {
+  "inputs": {
+   "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+  },
+  "class_type": "VAELoader",
+  "_meta": {
+   "title": "Video VAE"
+  }
+ },
+ "500:4": {
+  "inputs": {
+   "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+  },
+  "class_type": "VAELoader",
+  "_meta": {
+   "title": "Audio VAE"
+  }
+ },
+ "500:14": {
+  "inputs": {
+   "aspect_ratio": "16:9 (Widescreen)",
+   "megapixels": 0.4,
+   "multiple": 32
+  },
+  "class_type": "ResolutionSelector",
+  "_meta": {
+   "title": "ขนาด Stage 1 (0.4MP)"
+  }
+ },
+ "500:15": {
+  "inputs": {
+   "value": 8
+  },
+  "class_type": "PrimitiveFloat",
+  "_meta": {
+   "title": "ความยาว (วินาที)"
+  }
+ },
+ "500:18": {
+  "inputs": {
+   "sampler_name": "er_sde"
+  },
+  "class_type": "KSamplerSelect",
+  "_meta": {
+   "title": "Sampler Stage 1"
+  }
+ },
+ "500:19": {
+  "inputs": {
+   "scheduler": "beta",
+   "steps": 6,
+   "denoise": 1,
+   "model": [
+    "500:184",
+    0
+   ]
+  },
+  "class_type": "BasicScheduler",
+  "_meta": {
+   "title": "Scheduler Stage 1 (6 steps)"
+  }
+ },
+ "500:22": {
+  "inputs": {
+   "model_name": "t8_compat/BUNNY_H3_ActionLogic_Bridge_V1_T8_Compat.safetensors",
+   "enabled": true,
+   "alpha": 0.1,
+   "magnitude_match": "per_token",
+   "token_scope": "all_tokens",
+   "device": "auto",
+   "chunk_tokens": 256
+  },
+  "class_type": "MiniMaxH3SemanticBridgeConfigT8",
+  "_meta": {
+   "title": "Action Bridge 0.10 — ช่วยลำดับการกระทำ/ใครถือของ (enabled=false = ปิด)"
+  }
+ },
+ "500:46": {
+  "inputs": {
+   "value": 0
+  },
+  "class_type": "PrimitiveFloat",
+  "_meta": {
+   "title": "เริ่มเพลงที่วินาที (part 2 = ความยาว part 1 จริง เช่น 15.083)"
+  }
+ },
+ "500:47": {
+  "inputs": {
+   "expression": "a / 24",
+   "values.a": [
+    "500:68:16",
+    1
+   ]
+  },
+  "class_type": "ComfyMathExpression",
+  "_meta": {
+   "title": "ความยาวคลิป (วินาที)"
+  }
+ },
+ "500:48": {
+  "inputs": {
+   "start_index": [
+    "500:46",
+    0
+   ],
+   "duration": [
+    "500:47",
+    0
+   ],
+   "audio": [
+    "500:68:11",
+    15
+   ]
+  },
+  "class_type": "TrimAudioDuration",
+  "_meta": {
+   "title": "ตัดเพลงให้ยาวเท่าคลิปพอดี"
+  }
+ },
+ "500:49": {
+  "inputs": {
+   "audio": [
+    "500:48",
+    0
+   ],
+   "vae": [
+    "500:4",
+    0
+   ]
+  },
+  "class_type": "VAEEncodeAudio",
+  "_meta": {
+   "title": "VAE Encode Audio"
+  }
+ },
+ "500:50": {
+  "inputs": {
+   "value": 0,
+   "width": 32,
+   "height": 32
+  },
+  "class_type": "SolidMask",
+  "_meta": {
+   "title": "mask 0 = ห้ามแก้เสียง"
+  }
+ },
+ "500:51": {
+  "inputs": {
+   "samples": [
+    "500:49",
+    0
+   ],
+   "mask": [
+    "500:50",
+    0
+   ]
+  },
+  "class_type": "SetLatentNoiseMask",
+  "_meta": {
+   "title": "ล็อกเสียง Stage 1"
+  }
+ },
+ "500:52": {
+  "inputs": {
+   "av_latent": [
+    "500:68:21",
+    1
+   ]
+  },
+  "class_type": "LTXVSeparateAVLatent",
+  "_meta": {
+   "title": "Separate AV Latent"
+  }
+ },
+ "500:53": {
+  "inputs": {
+   "video_latent": [
+    "500:52",
+    0
+   ],
+   "audio_latent": [
+    "500:51",
+    0
+   ]
+  },
+  "class_type": "LTXVConcatAVLatent",
+  "_meta": {
+   "title": "latent (ภาพ + เพลงที่บังคับ) → Sampler Stage 1"
+  }
+ },
+ "500:60": {
+  "inputs": {
+   "string": [
+    "13",
+    0
+   ],
+   "regex_pattern": "^",
+   "replace": "r34l1sm\n",
+   "case_insensitive": true,
+   "multiline": false,
+   "dotall": false,
+   "count": 1
+  },
+  "class_type": "RegexReplace",
+  "_meta": {
+   "title": "🏷️ Trigger words: พิมพ์ในช่อง replace (ปิดท้ายด้วย Enter) → ต่อหน้า Prompt อัตโนมัติ · ช่อง ^ ห้ามแก้ · ปิดเองในโหมดการ์ตูน"
+  }
+ },
+ "500:61": {
+  "inputs": {
+   "stage1_seed": [
+    "45",
+    0
+   ],
+   "label": "",
+   "latent": [
+    "500:196",
+    0
+   ]
+  },
+  "class_type": "LongMaiSaveStage1Latent",
+  "_meta": {
+   "title": "💾 บันทึก Stage 1 (latent) — ชื่อเดียวกับคลิป preview"
+  }
+ },
+ "500:63": {
+  "inputs": {
+   "latent_file": "(ล่าสุด)"
+  },
+  "class_type": "LongMaiLoadStage1Latent",
+  "_meta": {
+   "title": "📂 เลือก Stage 1 ที่บันทึกไว้ — (ล่าสุด) = ใหม่สุด · กด R อัปเดตรายการ"
+  }
+ },
+ "500:68:11": {
+  "inputs": {
+   "references": [
+    "501",
+    0
+   ]
+  },
+  "class_type": "MiniMaxH3ReferenceSplitter",
+  "_meta": {
+   "title": "Fantastic H3 Reference Splitter"
+  }
+ },
+ "500:68:12": {
+  "inputs": {
+   "pictures.<Picture 1>": [
+    "500:68:11",
+    0
+   ],
+   "pictures.<Picture 2>": [
+    "500:68:11",
+    1
+   ],
+   "pictures.<Picture 3>": [
+    "500:68:11",
+    2
+   ],
+   "pictures.<Picture 4>": [
+    "500:68:11",
+    3
+   ],
+   "pictures.<Picture 5>": [
+    "500:68:11",
+    4
+   ],
+   "pictures.<Picture 6>": [
+    "500:68:11",
+    5
+   ],
+   "pictures.<Picture 7>": [
+    "500:68:11",
+    6
+   ],
+   "pictures.<Picture 8>": [
+    "500:68:11",
+    7
+   ],
+   "pictures.<Picture 9>": [
+    "500:68:11",
+    8
+   ],
+   "videos.<Video 1>": [
+    "500:68:11",
+    9
+   ],
+   "videos.<Video 2>": [
+    "500:68:11",
+    10
+   ],
+   "videos.<Video 3>": [
+    "500:68:11",
+    11
+   ],
+   "audios.<Audio 1>": [
+    "500:68:11",
+    15
+   ],
+   "audios.<Audio 2>": [
+    "500:68:11",
+    16
+   ],
+   "audios.<Audio 3>": [
+    "500:68:11",
+    17
+   ]
+  },
+  "class_type": "H3PromptReferenceInputs",
+  "_meta": {
+   "title": "H3 Reference Inputs"
+  }
+ },
+ "500:68:16": {
+  "inputs": {
+   "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17",
+   "values.a": [
+    "500:15",
+    0
+   ]
+  },
+  "class_type": "ComfyMathExpression",
+  "_meta": {
+   "title": "จำนวนเฟรม (17n+5)"
+  }
+ },
+ "500:68:17": {
+  "inputs": {
+   "noise_seed": [
+    "45",
+    0
+   ]
+  },
+  "class_type": "RandomNoise",
+  "_meta": {
+   "title": "Noise Stage 1 (seed มาจากปุ่ม 🎲 ด้านบน)"
+  }
+ },
+ "500:68:21": {
+  "inputs": {
+   "prompt": [
+    "500:188",
+    0
+   ],
+   "width": [
+    "500:14",
+    0
+   ],
+   "height": [
+    "500:14",
+    1
+   ],
+   "length": [
+    "500:68:16",
+    1
+   ],
+   "ref_image_size": "max",
+   "clip": [
+    "500:2",
+    0
+   ],
+   "vae": [
+    "500:3",
+    0
+   ],
+   "audio_vae": [
+    "500:4",
+    0
+   ],
+   "ref_images.ref_image_0": [
+    "500:68:11",
+    0
+   ],
+   "ref_images.ref_image_1": [
+    "500:68:11",
+    1
+   ],
+   "ref_images.ref_image_2": [
+    "500:68:11",
+    2
+   ],
+   "ref_images.ref_image_3": [
+    "500:68:11",
+    3
+   ],
+   "ref_images.ref_image_4": [
+    "500:68:11",
+    4
+   ],
+   "ref_images.ref_image_5": [
+    "500:68:11",
+    5
+   ],
+   "ref_images.ref_image_6": [
+    "500:68:11",
+    6
+   ],
+   "ref_images.ref_image_7": [
+    "500:68:11",
+    7
+   ],
+   "ref_images.ref_image_8": [
+    "500:68:11",
+    8
+   ],
+   "ref_videos.ref_video_0": [
+    "500:68:11",
+    9
+   ],
+   "ref_videos.ref_video_1": [
+    "500:68:11",
+    10
+   ],
+   "ref_videos.ref_video_2": [
+    "500:68:11",
+    11
+   ],
+   "ref_video_audios.ref_video_audio_0": [
+    "500:68:11",
+    12
+   ],
+   "ref_video_audios.ref_video_audio_1": [
+    "500:68:11",
+    13
+   ],
+   "ref_video_audios.ref_video_audio_2": [
+    "500:68:11",
+    14
+   ],
+   "ref_audios.ref_audio_0": [
+    "500:68:11",
+    15
+   ],
+   "ref_audios.ref_audio_1": [
+    "500:68:11",
+    16
+   ],
+   "ref_audios.ref_audio_2": [
+    "500:68:11",
+    17
+   ]
+  },
+  "class_type": "MiniMaxH3ReferenceToVideo",
+  "_meta": {
+   "title": "Reference to Video (Stage 1)"
+  }
+ },
+ "500:68:23": {
+  "inputs": {
+   "conditioning": [
+    "500:190",
+    0
+   ],
+   "semantic_bridge": [
+    "500:22",
+    0
+   ]
+  },
+  "class_type": "MiniMaxH3SemanticBridgeApplyT8",
+  "_meta": {
+   "title": "Bridge → Stage 1"
+  }
+ },
+ "500:68:24": {
+  "inputs": {
+   "model": [
+    "500:184",
+    0
+   ],
+   "conditioning": [
+    "500:68:23",
+    0
+   ]
+  },
+  "class_type": "BasicGuider",
+  "_meta": {
+   "title": "Basic Guider"
+  }
+ },
+ "500:68:25": {
+  "inputs": {
+   "noise": [
+    "500:68:17",
+    0
+   ],
+   "guider": [
+    "500:68:24",
+    0
+   ],
+   "sampler": [
+    "500:18",
+    0
+   ],
+   "sigmas": [
+    "500:19",
+    0
+   ],
+   "latent_image": [
+    "500:191",
+    0
+   ]
+  },
+  "class_type": "SamplerCustomAdvanced",
+  "_meta": {
+   "title": "Sampler Stage 1"
+  }
+ },
+ "500:68:27": {
+  "inputs": {
+   "fps": 24,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "codec": "auto",
+   "images": [
+    "500:68:26",
+    0
+   ],
+   "audio": [
+    "500:68:159",
+    0
+   ]
+  },
+  "class_type": "CreateVideo",
+  "_meta": {
+   "title": "รวมภาพ + เสียง (mux)"
+  }
+ },
+ "500:68:26": {
+  "inputs": {
+   "samples": [
+    "500:68:25",
+    0
+   ],
+   "vae": [
+    "500:3",
+    0
+   ]
+  },
+  "class_type": "VAEDecode",
+  "_meta": {
+   "title": "Decode ภาพ (VAEDecode)"
+  }
+ },
+ "500:68:159": {
+  "inputs": {
+   "samples": [
+    "500:68:25",
+    0
+   ],
+   "vae": [
+    "500:4",
+    0
+   ]
+  },
+  "class_type": "VAEDecodeAudio",
+  "_meta": {
+   "title": "Decode เสียง (VAEDecodeAudio)"
+  }
+ },
+ "500:69:29": {
+  "inputs": {
+   "av_latent": [
+    "500:193",
+    0
+   ]
+  },
+  "class_type": "LTXVSeparateAVLatent",
+  "_meta": {
+   "title": "แยก latent ภาพ/เสียง"
+  }
+ },
+ "500:69:30": {
+  "inputs": {
+   "model_name": "minimax_h3_latent_upscaler_3d_conv_v1_fp16.safetensors",
+   "mode": "megapixels",
+   "mode.megapixels": [
+    "500:86",
+    0
+   ],
+   "align": 32,
+   "enable_temporal_chunking": true,
+   "force_unload": false,
+   "device": "cuda",
+   "precision": "fp16",
+   "latent": [
+    "500:69:29",
+    0
+   ]
+  },
+  "class_type": "MinimaxH3LatentUpscaler3D",
+  "_meta": {
+   "title": "Latent Upscaler 3D (megapixels จากหน้าหลัก)"
+  }
+ },
+ "500:69:31": {
+  "inputs": {
+   "video_latent": [
+    "500:69:30",
+    0
+   ],
+   "audio_latent": [
+    "500:192",
+    0
+   ]
+  },
+  "class_type": "LTXVConcatAVLatent",
+  "_meta": {
+   "title": "รวม latent กลับ"
+  }
+ },
+ "500:69:32": {
+  "inputs": {
+   "expression": "round(((c*1048576*a/b)**0.5)/32)*32",
+   "values.a": [
+    "500:14",
+    0
+   ],
+   "values.b": [
+    "500:14",
+    1
+   ],
+   "values.c": [
+    "500:86",
+    0
+   ]
+  },
+  "class_type": "ComfyMathExpression",
+  "_meta": {
+   "title": "Stage 2 กว้าง (ตามตัวอัปสเกล ตาม Megapixels)"
+  }
+ },
+ "500:69:33": {
+  "inputs": {
+   "expression": "round(((c*1048576*b/a)**0.5)/32)*32",
+   "values.a": [
+    "500:14",
+    0
+   ],
+   "values.b": [
+    "500:14",
+    1
+   ],
+   "values.c": [
+    "500:86",
+    0
+   ]
+  },
+  "class_type": "ComfyMathExpression",
+  "_meta": {
+   "title": "Stage 2 สูง"
+  }
+ },
+ "500:69:35": {
+  "inputs": {
+   "conditioning": [
+    "500:201",
+    0
+   ],
+   "semantic_bridge": [
+    "500:22",
+    0
+   ]
+  },
+  "class_type": "MiniMaxH3SemanticBridgeApplyT8",
+  "_meta": {
+   "title": "Bridge → Stage 2"
+  }
+ },
+ "500:69:39": {
+  "inputs": {
+   "steps": [
+    "500:87",
+    0
+   ],
+   "start_sigma": [
+    "500:88",
+    0
+   ]
+  },
+  "class_type": "LongMaiStage2Sigmas",
+  "_meta": {
+   "title": "LongMai Stage 2 Sigmas (tiled upscale)"
+  }
+ },
+ "500:69:40": {
+  "inputs": {
+   "seed": [
+    "169",
+    0
+   ],
+   "tile_width": 896,
+   "tile_height": 704,
+   "overlap_x": 256,
+   "overlap_y": 320,
+   "model": [
+    "500:187",
+    0
+   ],
+   "positive": [
+    "500:69:35",
+    0
+   ],
+   "latent": [
+    "500:69:31",
+    0
+   ],
+   "sigmas": [
+    "500:69:39",
+    0
+   ]
+  },
+  "class_type": "LongMaiH3TiledSampler",
+  "_meta": {
+   "title": "🧱 Tiled Sampler (DENO, GPL-3.0) — แผ่น/ซ้อนทับตั้งที่นี่"
+  }
+ },
+ "500:69:42": {
+  "inputs": {
+   "fps": 24,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "codec": "auto",
+   "images": [
+    "500:69:41",
+    0
+   ],
+   "audio": [
+    "500:69:170",
+    0
+   ]
+  },
+  "class_type": "CreateVideo",
+  "_meta": {
+   "title": "รวมภาพ + เสียง (mux)"
+  }
+ },
+ "500:69:41": {
+  "inputs": {
+   "samples": [
+    "500:69:40",
+    0
+   ],
+   "vae": [
+    "500:3",
+    0
+   ]
+  },
+  "class_type": "VAEDecode",
+  "_meta": {
+   "title": "Decode ภาพ (VAEDecode)"
+  }
+ },
+ "500:69:170": {
+  "inputs": {
+   "samples": [
+    "500:69:40",
+    0
+   ],
+   "vae": [
+    "500:4",
+    0
+   ]
+  },
+  "class_type": "VAEDecodeAudio",
+  "_meta": {
+   "title": "Decode เสียง (VAEDecodeAudio)"
+  }
+ },
+ "500:73": {
+  "inputs": {
+   "audio_path": "",
+   "mode": "always",
+   "volume": 0.6,
+   "duration": 5,
+   "any_input": [
+    "500:197",
+    0
+   ]
+  },
+  "class_type": "PlaySoundKJ",
+  "_meta": {
+   "title": "🔔 เสียงแจ้งเตือน: Stage 1 (Preview) เสร็จ"
+  }
+ },
+ "500:74": {
+  "inputs": {
+   "audio_path": "",
+   "mode": "on_empty_queue",
+   "volume": 0.6,
+   "duration": 5,
+   "any_input": [
+    "500:199",
+    0
+   ]
+  },
+  "class_type": "PlaySoundKJ",
+  "_meta": {
+   "title": "🔔 เสียงแจ้งเตือน: อัปสเกลเสร็จ (รอจน 48 fps เสร็จด้วย)"
+  }
+ },
+ "500:76": {
+  "inputs": {
+   "attention": "comfy kitchen attention",
+   "model": [
+    "500:182",
+    0
+   ]
+  },
+  "class_type": "ModelAttentionBackend",
+  "_meta": {
+   "title": "⚡ Comfy-Kitchen attention (INT8) — ทั้ง 2 Stage"
+  }
+ },
+ "500:77": {
+  "inputs": {
+   "selection": "sla",
+   "selection.keep_percent": 10,
+   "start_percent": 0.2,
+   "end_percent": 1,
+   "dense_blocks": "",
+   "min_tokens": 12288,
+   "extra_tokens": 256,
+   "sink_conditioning": "exact_kv_and_rows",
+   "verbose": false,
+   "model": [
+    "7",
+    0
+   ]
+  },
+  "class_type": "BlockSparseAttention",
+  "_meta": {
+   "title": "⚡ Sparse Attention — Stage 1 · เปิด DMAD/Turbo → sla · ไม่มีตัวเร่ง → sol-attn"
+  }
+ },
+ "500:78": {
+  "inputs": {
+   "video_budget": 0.15,
+   "early_steps": 0,
+   "early_kv": 0.5,
+   "late_steps": 0,
+   "late_kv": 0.35,
+   "backend": "Kitchen INT8 64Q x 64KV (Quality)",
+   "early_schedule": "Ramp",
+   "video_token_order": "1x8x8",
+   "head_budgets": "Calibrated",
+   "model": [
+    "8",
+    0
+   ]
+  },
+  "class_type": "H3SparseAttentionAdvanced",
+  "_meta": {
+   "title": "H3 Sparse Attention (Advanced)"
+  }
+ },
+ "500:81": {
+  "inputs": {
+   "frame_idx": 0,
+   "positive": [
+    "500:201",
+    0
+   ],
+   "latent": [
+    "500:68:21",
+    1
+   ],
+   "vae": [
+    "500:3",
+    0
+   ],
+   "image": [
+    "80",
+    0
+   ]
+  },
+  "class_type": "MiniMaxH3AddGuide",
+  "_meta": {
+   "title": "🎬 First Frame (frame 0)"
+  }
+ },
+ "500:83": {
+  "inputs": {
+   "frame_idx": -1,
+   "positive": [
+    "500:189",
+    0
+   ],
+   "latent": [
+    "500:68:21",
+    1
+   ],
+   "vae": [
+    "500:3",
+    0
+   ],
+   "image": [
+    "82",
+    0
+   ]
+  },
+  "class_type": "MiniMaxH3AddGuide",
+  "_meta": {
+   "title": "🎬 Last Frame (frame -1)"
+  }
+ },
+ "500:86": {
+  "inputs": {
+   "value": 2
+  },
+  "class_type": "PrimitiveFloat",
+  "_meta": {
+   "title": "⬆️ Stage 2 Megapixels (2.0 = 1952x1088)"
+  }
+ },
+ "500:87": {
+  "inputs": {
+   "value": 1
+  },
+  "class_type": "PrimitiveInt",
+  "_meta": {
+   "title": "⬆️ Stage 2 Steps"
+  }
+ },
+ "500:88": {
+  "inputs": {
+   "value": 0.632
+  },
+  "class_type": "PrimitiveFloat",
+  "_meta": {
+   "title": "⬆️ Stage 2 Denoise"
+  }
+ },
+ "500:90": {
+  "inputs": {
+   "folder": "LongMai",
+   "name": [
+    "500:194",
+    0
+   ]
+  },
+  "class_type": "LongMaiOutputNames",
+  "_meta": {
+   "title": "🏷️ ชื่อไฟล์ผลลัพธ์ (preview / 24fps / 48fps)"
+  }
+ },
+ "500:149": {
+  "inputs": {
+   "fps": 24,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "codec": "auto",
+   "images": [
+    "500:69:41",
+    0
+   ],
+   "audio": [
+    "500:69:170",
+    0
+   ]
+  },
+  "class_type": "CreateVideo",
+  "_meta": {
+   "title": "รวมภาพ 24 fps + เสียง"
+  }
+ },
+ "500:150": {
+  "inputs": {
+   "ckpt_name": "rife49.pth",
+   "clear_cache_after_n_frames": 10,
+   "multiplier": 2,
+   "fast_mode": true,
+   "ensemble": true,
+   "scale_factor": 1,
+   "dtype": "float32",
+   "torch_compile": false,
+   "batch_size": 1,
+   "frames": [
+    "500:69:41",
+    0
+   ]
+  },
+  "class_type": "RIFE VFI",
+  "_meta": {
+   "title": "🎞️ RIFE → 48 fps (การ์ด NVIDIA ทุกรุ่น)"
+  }
+ },
+ "500:151": {
+  "inputs": {
+   "multiplier": 2,
+   "images": [
+    "500:204",
+    0
+   ],
+   "source_images": [
+    "500:69:41",
+    0
+   ]
+  },
+  "class_type": "LongMaiMatchFrameCount",
+  "_meta": {
+   "title": "จำนวนเฟรม = 2 เท่าพอดี (ตรงเสียง)"
+  }
+ },
+ "500:152": {
+  "inputs": {
+   "fps": 48,
+   "bit_depth": "auto",
+   "color_space": "sRGB",
+   "codec": "auto",
+   "images": [
+    "500:151",
+    0
+   ],
+   "audio": [
+    "500:69:170",
+    0
+   ]
+  },
+  "class_type": "CreateVideo",
+  "_meta": {
+   "title": "รวมภาพ 48 fps + เสียง"
+  }
+ },
+ "500:161": {
+  "inputs": {
+   "video_budget": 0.15,
+   "early_steps": 0,
+   "early_kv": 0.5,
+   "late_steps": 0,
+   "late_kv": 0.35,
+   "backend": "Kitchen INT8 64Q x 64KV (Quality)",
+   "early_schedule": "Ramp",
+   "video_token_order": "1x8x8",
+   "head_budgets": "Calibrated",
+   "model": [
+    "500:183",
+    0
+   ]
+  },
+  "class_type": "H3SparseAttentionAdvanced",
+  "_meta": {
+   "title": "H3 Sparse Attention (Advanced)"
+  }
+ },
+ "500:166": {
+  "inputs": {
+   "chunks": 8,
+   "seq_threshold": 2048,
+   "model": [
+    "500:1",
+    0
+   ]
+  },
+  "class_type": "MiniMaxChunkFeedForward",
+  "_meta": {
+   "title": "🧩 Chunk Feed-Forward (ประหยัด VRAM)"
+  }
+ },
+ "500:167": {
+  "inputs": {
+   "head_chunks": 8,
+   "model": [
+    "500:166",
+    0
+   ]
+  },
+  "class_type": "MiniMaxLowVRAMAttention",
+  "_meta": {
+   "title": "🧩 Low VRAM Attention (ประหยัด VRAM)"
+  }
+ },
+ "500:172": {
+  "inputs": {
+   "value": true
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "⑤ อัปสเกล Stage 2 (24 fps)"
+  }
+ },
+ "500:173": {
+  "inputs": {
+   "value": false
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "⑥ 48 fps (ต้องเปิด Stage 2)"
+  }
+ },
+ "500:174": {
+  "inputs": {
+   "value": true
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "④-B ใช้ Stage 1 ที่บันทึกไว้ (ไม่เจนใหม่)"
+  }
+ },
+ "500:175": {
+  "inputs": {
+   "value": false
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "🎤 Force Audio (ร้อง/ขยับปากตาม <Audio 1>)"
+  }
+ },
+ "500:176": {
+  "inputs": {
+   "value": false
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "🏷️ Trigger โหมดสมจริง (r34l1sm)"
+  }
+ },
+ "500:177": {
+  "inputs": {
+   "value": true
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "⚡ โหมดเร็ว (Comfy-Kitchen + Sparse Attention)"
+  }
+ },
+ "500:178": {
+  "inputs": {
+   "value": false
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "🎬 First Frame"
+  }
+ },
+ "500:179": {
+  "inputs": {
+   "value": false
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "🎬 Last Frame"
+  }
+ },
+ "500:180": {
+  "inputs": {
+   "value": false
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "🧩 Chunking + Low VRAM (ประหยัด VRAM)"
+  }
+ },
+ "500:181": {
+  "inputs": {
+   "value": true
+  },
+  "class_type": "PrimitiveBoolean",
+  "_meta": {
+   "title": "⬆️ Stage 2 ใช้ LoRA (sla) · ปิด = sol-attn"
+  }
+ },
+ "500:182": {
+  "inputs": {
+   "switch": [
+    "500:180",
+    0
+   ],
+   "on_false": [
+    "500:1",
+    0
+   ],
+   "on_true": [
+    "500:167",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "🧩 Chunking เปิด/ปิด"
+  }
+ },
+ "500:183": {
+  "inputs": {
+   "switch": [
+    "500:177",
+    0
+   ],
+   "on_false": [
+    "500:182",
+    0
+   ],
+   "on_true": [
+    "500:76",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "⚡ attention ฐาน"
+  }
+ },
+ "500:184": {
+  "inputs": {
+   "switch": [
+    "500:177",
+    0
+   ],
+   "on_false": [
+    "7",
+    0
+   ],
+   "on_true": [
+    "500:77",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "⚡ model Stage 1"
+  }
+ },
+ "500:185": {
+  "inputs": {
+   "switch": [
+    "500:177",
+    0
+   ],
+   "on_false": [
+    "8",
+    0
+   ],
+   "on_true": [
+    "500:202",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "⚡ Stage 2 (LoRA)"
+  }
+ },
+ "500:186": {
+  "inputs": {
+   "switch": [
+    "500:177",
+    0
+   ],
+   "on_false": [
+    "500:183",
+    0
+   ],
+   "on_true": [
+    "500:203",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "⚡ Stage 2 (ไม่ใช้ LoRA)"
+  }
+ },
+ "500:187": {
+  "inputs": {
+   "switch": [
+    "500:181",
+    0
+   ],
+   "on_false": [
+    "500:186",
+    0
+   ],
+   "on_true": [
+    "500:185",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "⬆️ Stage 2 LoRA / sol-attn"
+  }
+ },
+ "500:188": {
+  "inputs": {
+   "switch": [
+    "500:176",
+    0
+   ],
+   "on_false": [
+    "13",
+    0
+   ],
+   "on_true": [
+    "500:60",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "🏷️ ใส่ trigger หรือไม่"
+  }
+ },
+ "500:189": {
+  "inputs": {
+   "switch": [
+    "500:178",
+    0
+   ],
+   "on_false": [
+    "500:201",
+    0
+   ],
+   "on_true": [
+    "500:81",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "🎬 First Frame"
+  }
+ },
+ "500:190": {
+  "inputs": {
+   "switch": [
+    "500:179",
+    0
+   ],
+   "on_false": [
+    "500:189",
+    0
+   ],
+   "on_true": [
+    "500:83",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "🎬 Last Frame"
+  }
+ },
+ "500:191": {
+  "inputs": {
+   "switch": [
+    "500:175",
+    0
+   ],
+   "on_false": [
+    "500:68:21",
+    1
+   ],
+   "on_true": [
+    "500:53",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "🎤 latent Stage 1"
+  }
+ },
+ "500:192": {
+  "inputs": {
+   "switch": [
+    "500:175",
+    0
+   ],
+   "on_false": [
+    "500:69:29",
+    1
+   ],
+   "on_true": [
+    "500:69:29",
+    1
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "🎤 เสียง Stage 2 (Tiled Sampler ล็อกเสียงเองแล้ว)"
+  }
+ },
+ "500:193": {
+  "inputs": {
+   "switch": [
+    "500:174",
+    0
+   ],
+   "on_false": [
+    "500:68:25",
+    1
+   ],
+   "on_true": [
+    "500:63",
+    0
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "④ แหล่ง Stage 1 สำหรับอัปสเกล"
+  }
+ },
+ "500:194": {
+  "inputs": {
+   "switch": [
+    "500:174",
+    0
+   ],
+   "on_false": [
+    "500:61",
+    0
+   ],
+   "on_true": [
+    "500:63",
+    2
+   ]
+  },
+  "class_type": "ComfySwitchNode",
+  "_meta": {
+   "title": "ชื่อไฟล์: Stage 1 ใหม่ / ที่บันทึกไว้"
+  }
+ },
+ "500:195": {
+  "inputs": {
+   "enable": [
+    "500:174",
+    0
+   ],
+   "invert": true,
+   "value": [
+    "500:68:27",
+    0
+   ]
+  },
+  "class_type": "LongMaiGate",
+  "_meta": {
+   "title": "④ Preview Stage 1 (เฉพาะตอนเจนใหม่)"
+  }
+ },
+ "500:196": {
+  "inputs": {
+   "enable": [
+    "500:174",
+    0
+   ],
+   "invert": true,
+   "value": [
+    "500:68:25",
+    1
+   ]
+  },
+  "class_type": "LongMaiGate",
+  "_meta": {
+   "title": "💾 บันทึก latent (เฉพาะตอนเจนใหม่)"
+  }
+ },
+ "500:197": {
+  "inputs": {
+   "enable": [
+    "500:174",
+    0
+   ],
+   "invert": true,
+   "value": [
+    "500:68:27",
+    0
+   ]
+  },
+  "class_type": "LongMaiGate",
+  "_meta": {
+   "title": "🔔 Stage 1 เสร็จ"
+  }
+ },
+ "500:198": {
+  "inputs": {
+   "enable": [
+    "500:172",
+    0
+   ],
+   "invert": false,
+   "value": [
+    "500:149",
+    0
+   ]
+  },
+  "class_type": "LongMaiGate",
+  "_meta": {
+   "title": "⑤ วิดีโอ 24 fps"
+  }
+ },
+ "500:199": {
+  "inputs": {
+   "enable": [
+    "500:172",
+    0
+   ],
+   "invert": false,
+   "value": [
+    "500:69:42",
+    0
+   ]
+  },
+  "class_type": "LongMaiGate",
+  "_meta": {
+   "title": "🔔 อัปสเกลเสร็จ"
+  }
+ },
+ "500:200": {
+  "inputs": {
+   "enable": [
+    "500:173",
+    0
+   ],
+   "invert": false,
+   "value": [
+    "500:152",
+    0
+   ]
+  },
+  "class_type": "LongMaiGate",
+  "_meta": {
+   "title": "⑥ วิดีโอ 48 fps"
+  }
+ },
+ "500:201": {
+  "inputs": {
+   "conditioning": [
+    "500:68:21",
+    0
+   ],
+   "clip": [
+    "500:2",
+    0
+   ]
+  },
+  "class_type": "LongMaiTextEncoderUnload",
+  "_meta": {
+   "title": "Text Encoder Unload (DENO, GPL-3.0)"
+  }
+ },
+ "500:202": {
+  "inputs": {
+   "fused_qkv": "auto",
+   "mlp_memory": "auto",
+   "chunk_rows": 4096,
+   "preserve_precision": true,
+   "precision_mode": "Preserve native",
+   "qkv_streaming_mode": "Auto",
+   "embedding_memory_mode": "Auto",
+   "kitchen_v_memory_mode": "Standard",
+   "model": [
+    "500:78",
+    0
+   ]
+  },
+  "class_type": "H3MemoryOptimization",
+  "_meta": {
+   "title": "H3 Memory Optimization"
+  }
+ },
+ "500:203": {
+  "inputs": {
+   "fused_qkv": "auto",
+   "mlp_memory": "auto",
+   "chunk_rows": 4096,
+   "preserve_precision": true,
+   "precision_mode": "Preserve native",
+   "qkv_streaming_mode": "Auto",
+   "embedding_memory_mode": "Auto",
+   "kitchen_v_memory_mode": "Standard",
+   "model": [
+    "500:161",
+    0
+   ]
+  },
+  "class_type": "H3MemoryOptimization",
+  "_meta": {
+   "title": "Memory Optimization (ไม่ใช้ LoRA)"
+  }
+ },
+ "500:204": {
+  "inputs": {
+   "multiplier": 2,
+   "threshold": 0.06,
+   "images": [
+    "500:150",
+    0
+   ],
+   "source_images": [
+    "500:69:41",
+    0
+   ]
+  },
+  "class_type": "LongMaiShotCutFix",
+  "_meta": {
+   "title": "✂️ ตัดช็อตให้คม (แทนเฟรมเบลอตรงรอยตัด)"
+  }
+ }
+}

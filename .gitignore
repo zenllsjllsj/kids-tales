@@ -21,3 +21,11 @@ stories/*/qc/
 stories/*/tela/*
 !stories/*/tela/reroll_list.txt
 !stories/*/tela/reroll_parts.txt
+# dashboard runtime files
+dashboard/cache/
+dashboard/state/
+stories/*/review.json.tmp
+# this PC's paths (setup/setup.py writes it); downloads and smoke-test output
+config.json
+setup/downloads/
+tools/test_out/
