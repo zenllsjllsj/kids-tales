@@ -11,24 +11,6 @@
 
 แผนและสถานะละเอียด: [PLAN.md](PLAN.md) · ข้อความโพสต์ทุกเรื่อง: [POSTS.md](POSTS.md)
 
-## ตอนที่มี
-
-| ตอน | เรื่อง | ความยาว | ฉาก | สถานะ |
-|---|---|---|---|---|
-| 1 | The Frog Prince | 2:00 | 14 | เสร็จ (อยู่ในโฟลเดอร์แยก `F:\EA Gold\frog-prince`, ไม่อยู่ใน repo นี้) |
-| 2 | The Tortoise and the Hare | 2:00 | 14 | เสร็จ (LongMai) |
-| 3 | The Lion and the Mouse | 2:00 | 14 | เสร็จ (tela) |
-| 4 | The Three Little Pigs | 7:20 | 54 | เสร็จ (tela) |
-| 5 | The Little Red Hen | 6:48 | 50 | เสร็จ (tela) |
-| 6 | The Elves and the Shoemaker | 6:48 | 50 | เสร็จ (tela) |
-| 7 | The Ugly Duckling | 6:48 | 50 | เสร็จ (tela) |
-| 8 | Goldilocks and the Three Bears | 6:48 | 50 | เสร็จ (tela) |
-| 9 | Stone Soup | 6:48 | 50 | เสร็จ (tela) |
-| 10 | The Emperor's New Clothes | 6:48 | 50 | เสร็จ (tela) |
-| 11 | Jack and the Beanstalk | 6:48 | 50 | เสร็จ (tela) 2026-12-11 |
-| 12 | The Golden Goose | 6:48 | 50 | กำลังทำ: บท เสียง บอร์ด เพลงเสร็จแล้ว รอคิว GPU |
-
-ตอน 3–11 รอเจ้าของตรวจก่อนโพสต์ (ยังไม่ได้อัปโหลดที่ไหน)
 
 ## โครงสร้าง
 
