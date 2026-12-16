@@ -107,7 +107,7 @@ python post_meta.py --all                                   # ข้อควา
 
 ## กฎความปลอดภัยของเครื่อง (สำคัญ)
 
-- เครื่องนี้รัน MT5 จริง 5 ตัว: **tela ต้องรันใต้ `capped_run.py` เสมอ** (`--cap 25`) watchdog ฆ่า tela ถ้า commit ว่าง < 5 GB
+- **tela ต้องรันใต้ `capped_run.py` เสมอ** (`--cap 25`) watchdog ฆ่า tela ถ้า commit ว่าง < 5 GB
 - `tela_render.py` จะไม่เริ่ม tela จนกว่า **ไม่มี ComfyUI** และ **commit ว่าง ≥ 26.4 GB** (`--need-gb`) ก่อนทุกฉาก; ถ้ารอเกิน `--wait-max` จะข้ามฉากนั้น ไม่ฝืนเริ่ม
 - ComfyUI กับ tela ห้ามรันพร้อมกัน; GPU ใช้ร่วมกับโปรเจกต์ vertical-drama และ gag-shorts ทีละงาน
 - หยุดสคริปต์คิวงานแล้ว ต้องเช็ก `tela.exe` / `capped_run.py` ที่ค้างด้วย
@@ -126,5 +126,5 @@ python post_meta.py --all                                   # ข้อควา
 
 - วิดีโอ รูป เสียง เพลง (ราว 17 GB) อยู่ในเครื่องเท่านั้น ดู `.gitignore`
 - โมเดล AI (tela, H3, Qwen-Image, Stable Audio, ACE-Step) และตัว tela ที่ `E:\tela`
-- `boards.py` ใช้ `comfy.py` / `stills.py` จากโปรเจกต์ `F:\EA Gold\kids-story\engine`
-- ตอน 1 The Frog Prince อยู่ที่ `F:\EA Gold\frog-prince`
+- `boards.py` ใช้ `comfy.py` / `stills.py` จากโปรเจกต์
+
